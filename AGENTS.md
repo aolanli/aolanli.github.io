@@ -36,6 +36,18 @@ Do not treat rendering as validated until `bundle exec jekyll build` succeeds.
   articles, or articles in press.
 - Keep private application logistics and immigration details off the website.
 
+### Public CV synchronization
+
+As requested on 2026-09-30, keep the website CV aligned with the latest
+general CV in `../CV/Aolan_Li_CV.tex`, including experience, technical
+expertise, the full presentations/abstracts list, preprints, and service.
+Do not maintain a separately shortened "Selected" version. Use the verified
+shared profile and explicit user corrections to resolve stale CV wording,
+including the 2026-09-29 statistical-planning clarification. Apply the
+privacy and publication-visibility rules above before writing public source
+or PDF files. This policy does not authorize editing the private general CV
+or publishing website changes.
+
 ## Repository and deployment
 
 - Preserve the existing Git history, branches, framework, and deployment

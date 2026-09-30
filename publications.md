@@ -9,7 +9,7 @@ Peer-reviewed articles, preprints, conference publications, and
 open research data.
 </p>
 
-<p class="publication-updated">Last updated September 21, 2026.</p>
+<p class="publication-updated">Last updated September 30, 2026.</p>
 
 ### Journal Articles
 
@@ -17,11 +17,11 @@ open research data.
 
 1. Zhao, T., **Li, A.**, Chen, M. H., Matson, A., & Cong, X. S. (2026). Early-life painful and stressful exposures and neurodevelopment in preterm infants. *Frontiers in Pediatrics 14*, 1820878. [[DOI]](https://doi.org/10.3389/fped.2026.1820878)
 
-1. Wu, W., **Li, A.**, Zhao, T., Chen, J., Lainwara S., Matson, A. P.,  Chen, M.H. and Cong, X. (2026). The longitudinal impact of early relational contact in the NICU and the post-discharge childcare quality on preterm infants’ behavioural development up to 18–24 months of corrected age. *Infant and Child Development 35*(2), e70090. [[DOI]](https://doi.org/10.1002/icd.70090)
+1. Wu, W., **Li, A.**, Zhao, T., Chen, J., Lainwala, S., Matson, A. P., Chen, M. H., & Cong, X. (2026). The longitudinal impact of early relational contact in the NICU and the post-discharge childcare quality on preterm infants’ behavioural development up to 18–24 months of corrected age. *Infant and Child Development 35*(2), e70090. [[DOI]](https://doi.org/10.1002/icd.70090)
 
 1. **Li, A.**, Liu, P. Y., Wang, Y. B., Milkey, A., Lewis, P. O. & Chen, M. H. (2026). A comparison of Monte Carlo based marginal likelihood estimators. *Wiley Interdisciplinary Reviews: Computational Statistics 18*(1), e70058. [[DOI]](https://doi.org/10.1002/wics.70058)
 
-1. Graziano, T. A., **Li, A.**, Oppong, A. F., Cousin, L., Kelly, D. L., Starkweather, A., & Lyon, D. E. (2026). Racial disparities in psychoneurological symptoms and health-promoting behaviors among breast cancer survivors: A two-year longitudinal study. *Oncology Nursing Forum, 53*(1), 1-15. [[DOI]](https://doi.org/10.1188/26.ONF.e26535244)
+1. Yang, G. S., Graziano, T. A., **Li, A.**, Oppong, A. F., Cousin, L., Kelly, D. L., Starkweather, A., & Lyon, D. E. (2026). Racial disparities in psychoneurological symptoms and health-promoting behaviors among breast cancer survivors: A two-year longitudinal study. *Oncology Nursing Forum, 53*(1), 1-15. [[DOI]](https://doi.org/10.1188/26.ONF.e26535244)
 
 1. Zhao, T., **Li, A.**, Wu, W., Chen, J., Combellick, J., Chen, M. H., & Cong, X. (2026). Maternal racial differences and socioeconomic status in preterm infant neurodevelopment, feeding, and growth. *Nursing Research, 75*(2), 88-95.
 [[DOI]](https://doi.org/10.1097/NNR.0000000000000878)
@@ -72,16 +72,14 @@ open research data.
 
 1. <span class="status-badge">Accepted</span> Zhao, T., Dostova, Y. A., **Li, A.**, Crespo, J., Potts-Thompson, S., Matute-Arcos, E., Prescott, L., Tsai, T., & Taylor, J. Y. (2026). Expanding the role of nurse practitioners in reproductive endocrinology and infertility: Outcomes from an NP-led fertility practice and comparison with U.S. national benchmarks. *Foundation for Reproductive Medicine Conference (FRMC 2026)*, New York, NY, December 4–6, 2026. [[Conference]](https://www.foundationforreprodmed.com/fertilityconferencenewyorknewyork)
 
+1. <span class="status-badge">Accepted</span> Wu, W., **Li, A.**, Rodriquez, L., Starkweather, A., Chen, J., & Cong, X. S. (2026, October 26–30). Longitudinal QST phenotyping reveals microbiome and symptom profiles in irritable bowel syndrome [Poster accepted for presentation]. *IASP 2026 World Congress on Pain*, Bangkok, Thailand. Abstract #341; scheduled October 27; presenting author: Weizi Wu. [[Official abstract]](https://worldcongressonpain.secure-platform.com/a/solicitations/103001/sessiongallery/schedule/items/95121/application/9031)
+
 1. Judge, M., Xu, W., **Li, A.**, Hayley, Y., Michelle, S., & Salner, A. (2025). Informing Educational Outreach in Oncology: Evaluation of Dietary Consumption Patterns, Supplement Consumption and Clinical Factors in Breast Cancer Survivors. *Journal of the Academy of Nutrition and Dietetics, 125*(10), A27. [[DOI]](https://doi.org/10.1016/j.jand.2025.06.083)
 
 1. Zhao, T., **Li, A.**, Graziano, T., Chen, M. H., Matson, A., & Cong, X. (2025).
    Racial Disparity in the Association between Early Life Pain/Stress Exposure and Neurodevelopmental Outcomes among Black and White Preterm Infants.
   *ENRS’ 37th Annual Scientific Sessions (Philadelphia, PA)*.
   [[Conference]](https://enrs.memberclicks.net/2025-conference)
-
-1. Wu, W., **Li, A.**, Graziano, T., Salner, A., Chen, M. H., Judge, M. P., Cong, X., & Xu, W. (2024).
-   Chemotherapy-Related Symptoms Trajectories and the Linkage with Physical Activity and Diet in Colorectal Cancer Patients.
-  *ENRS Annual Scientific Sessions.*
 
 1. Oppong, A., **Li, A.**, Graziano, T., & Yang, G. S. (2024, April).
    Symptom Burdens and Social Factors in Older Cancer Survivors Receiving Immunotherapy: Insights from the NIH All of Us Research Program.
@@ -98,10 +96,14 @@ open research data.
   *Council for the Advancement of Nursing Science* (Virtual event).
   [[CANS]](https://aannet.org/page/cans)
 
-1. **Li, A.**, & Graziano, T. (2023, April).
+1. Yang, G. S., **Li, A.**, Graziano, T., Starkweather, A. R., & Cong, X. (2023, April).
    Association of Social Determinants of Health and COVID-19-Related Behaviors with Cervical Cancer Screening in Hispanic Women.
-  *Oncology Nursing Society (ONS) Congress* (Poster abstract).
+  *48th Oncology Nursing Society Congress*, San Antonio, TX (Poster presentation).
   [[Abstracts]](https://www.proquest.com/openview/47670243e837e114d65ef2a089a6fc84/1?pq-origsite=gscholar&cbl=37213)
+
+1. Wu, W., Xu, W., & **Li, A.** (2023, March).
+   Chemotherapy-Related Symptoms Trajectories and the Linkage with Physical Activity and Diet in Colorectal Cancer Patients.
+  *Eastern Nursing Research Society 35th Annual Scientific Sessions*, Philadelphia, PA, March 23–24, 2023.
 
 ### Open Data
 
