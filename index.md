@@ -12,8 +12,8 @@ permalink: /
 
 <p class="hero-lead">Bayesian statistician working across statistical methodology, clinical trials, and collaborative biomedical research.</p>
 
-I conduct collaborative statistical research at the Yale University School of
-Nursing. I earned a Ph.D. in Statistics and an M.S. in Biostatistics from the
+At the Yale School of Nursing, I collaborate with clinical investigators on
+longitudinal studies of neurodevelopment and the microbiome. I earned a Ph.D. in Statistics and an M.S. in Biostatistics from the
 University of Connecticut. My work connects Bayesian model comparison and
 Monte Carlo computation with longitudinal, multivariate, microbiome, and
 multi-omics applications.
@@ -80,7 +80,7 @@ multi-omics applications.
     <div>
       <h3>Program Administrator</h3>
       <p class="affiliation">Yale University School of Nursing</p>
-      <p>Biostatistical lead across NIH-funded studies in neurodevelopment, microbiome science, and symptom research.</p>
+      <p>I use family-structured models to study sex differences and co-twin similarity in preterm infants. On other biomedical studies, I work with investigators on sample size and power.</p>
     </div>
   </article>
   <article class="timeline-item">

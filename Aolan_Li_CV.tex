@@ -1,18 +1,16 @@
-% Public curriculum vitae synchronized with the general CV, 2026-09-30.
-% Verified profile records and user corrections govern factual wording.
-% Website privacy and publication-visibility rules apply.
-% IASP poster presentation confirmed by official certificate, 2026-12-01.
+% Public curriculum vitae synchronized with the general CV, 2026-12-01.
 
 \documentclass[letterpaper,11pt]{article}
 
 \usepackage[T1]{fontenc}
 \usepackage[english]{babel}
 \usepackage{charter}
-\usepackage[letterpaper,top=0.58in,bottom=0.58in,left=0.68in,right=0.68in]{geometry}
+\usepackage[letterpaper,top=0.58in,bottom=0.50in,left=0.68in,right=0.68in]{geometry}
 \usepackage{array}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
 \usepackage{microtype}
+\usepackage{needspace}
 \usepackage{tabularx}
 \usepackage{titlesec}
 \usepackage{xcolor}
@@ -28,7 +26,7 @@
 \hypersetup{
   pdftitle={Aolan Li - Curriculum Vitae},
   pdfauthor={Aolan Li},
-  pdfsubject={Statistics, pain research, machine learning, and multi-omics},
+  pdfsubject={Bayesian inference, longitudinal research, and EHR-based real-world data analysis},
   colorlinks=true,
   urlcolor=cvblue,
   linkcolor=cvtext
@@ -37,10 +35,12 @@
 \urlstyle{same}
 \color{cvtext}
 \raggedright
+\raggedbottom
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
 \setlength{\emergencystretch}{2em}
+\linespread{0.97}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -52,34 +52,45 @@
   {\color{cvblue}\large\bfseries\scshape}
   {}{0pt}{}
   [\vspace{1pt}\color{cvtext}\titlerule]
-\titlespacing*{\section}{0pt}{8pt}{5pt}
+\titlespacing*{\section}{0pt}{6pt}{4pt}
 
 \newcommand{\educationEntry}[4]{%
   \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{1.85in}@{}}
     \textbf{#1} & \textbf{#2} \\
     \textit{#3} & \textit{#4}
-  \end{tabularx}\vspace{4pt}
-}
-
-\newcommand{\experienceEntry}[4]{%
-  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{1.95in}@{}}
-    \textbf{#1} & \textbf{\small #2} \\
-    \textit{#3} & \textit{\small #4}
   \end{tabularx}\vspace{2pt}
 }
 
+\newcommand{\experienceEntry}[4]{%
+  \Needspace{4\baselineskip}%
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}>{\raggedleft\arraybackslash}p{1.95in}@{}}
+    \textbf{#1} & \textbf{\small #2} \\
+    \textit{#3} & \textit{\small #4}
+  \end{tabularx}\par\nobreak\vspace{2pt}
+}
+
 \newenvironment{cvbullets}{%
-  \begin{itemize}[leftmargin=0.18in,label=\textbullet,itemsep=2.5pt,topsep=2pt,parsep=0pt,partopsep=0pt]
+  \begin{itemize}[leftmargin=0.18in,label=\textbullet,itemsep=2pt,topsep=2pt,parsep=0pt,partopsep=0pt]
   \small
+  \interlinepenalty=200
+  \clubpenalty=10000
+  \widowpenalty=10000
 }{\end{itemize}}
 
 \newenvironment{publist}[1][1]{%
   \begin{enumerate}[leftmargin=0.30in,labelsep=0.08in,itemsep=2.5pt,topsep=3pt,parsep=0pt,partopsep=0pt,start=#1]
+  \small
+  \interlinepenalty=10000
+  \clubpenalty=10000
+  \widowpenalty=10000
 }{\end{enumerate}}
 
 \newenvironment{presentationlist}{%
-  \begin{enumerate}[leftmargin=0.30in,labelsep=0.08in,itemsep=2.5pt,topsep=3pt,parsep=0pt,partopsep=0pt]
+  \begin{enumerate}[leftmargin=0.30in,labelsep=0.08in,itemsep=1.5pt,topsep=3pt,parsep=0pt,partopsep=0pt]
   \small
+  \interlinepenalty=10000
+  \clubpenalty=10000
+  \widowpenalty=10000
 }{\end{enumerate}}
 
 \begin{document}
@@ -95,7 +106,7 @@
 
 \section{Summary}
 \small
-Statistician with a Ph.D. in Statistics and an M.S. in Biostatistics applying Bayesian methods, Monte Carlo computation, longitudinal modeling, and machine learning to biomedical and nursing research. Lead collaborative biostatistical work and independently contribute statistical planning, analysis, and sample-size/power calculations across projects. Develop reproducible R workflows for analysis, interpretation, and manuscript reporting. Prior FDA CDER ORISE experience.
+Statistician specializing in \textbf{Bayesian inference}, Bayesian model comparison, and Monte Carlo methods. Conducts biomedical research with clinical investigators at the Yale School of Nursing. Additional experience includes \textbf{EHR-based real-world data (RWD) analysis} in the NIH All of Us Research Program and oncology trial simulations during an ORISE internship at FDA CDER.
 \normalsize
 
 \section{Education}
@@ -123,9 +134,9 @@ Statistician with a Ph.D. in Statistics and an M.S. in Biostatistics applying Ba
   {Yale University School of Nursing, Orange, Connecticut}
   {}
 \begin{cvbullets}
-  \item Lead biostatistical work across NIH-funded neurodevelopment, microbiome, and symptom studies; independently contribute statistical planning and analysis components across projects, including sample-size and power calculations.
-  \item Define sex-related estimands for preterm-infant research and develop longitudinal and family-structured models, including family ICC assessment; implement reproducible R workflows with diagnostics and sensitivity analyses.
-  \item Communicate methodological choices and findings directly to PIs and clinical collaborators; deliver publication-ready visualizations, reproducible supplementary materials, and manuscript methods and results.
+  \item Translate questions about sex differences and co-twin similarity in NIH-funded preterm-infant observational cohorts into estimands and family-structured models; assess model assumptions and sensitivity to analytical choices.
+  \item Develop reproducible R analyses of neurodevelopmental outcomes and microbiome trajectories; prepare manuscript Methods and Results, figures, and supplementary tables, and discuss interpretation directly with PIs and clinical collaborators.
+  \item Perform sample-size and power calculations across additional biomedical projects; discuss analysis strategies and target comparisons with investigators to clarify the questions their studies can address.
 \end{cvbullets}
 
 \experienceEntry
@@ -134,9 +145,11 @@ Statistician with a Ph.D. in Statistics and an M.S. in Biostatistics applying Ba
   {University of Connecticut, Storrs, Connecticut}
   {}
 \begin{cvbullets}
-  \item Developed Bayesian and Monte Carlo methods for model comparison and longitudinal data analysis, contributing to dissertation research and peer-reviewed methodological publications.
-  \item Led biomedical analyses across NIH- and NSF-funded projects, independently contributing statistical planning and sample-size/power calculations; guided model selection, interpretation, and manuscript reporting.
-  \item Evaluated classical and causal mediation methods and applied them to social-science data to estimate direct and indirect effects; contributed reproducible analyses and statistical interpretation.
+  \item Developed Bayesian and Monte Carlo methods for model comparison and longitudinal analysis, contributing to dissertation research and methodological publications.
+  \item Analyzed longitudinal preterm-infant cohorts and clinical studies of irritable bowel syndrome, addressing symptoms, neurodevelopment, and microbiome profiles; discussed model choices and findings with investigators and contributed manuscript text, tables, and figures.
+  \item Conducted simulation-based power analyses for a proposed dietary intervention, using pilot-data estimates and incorporating repeated measurements and missing visits to compare sample-size and treatment-effect scenarios.
+  \item \textbf{Real-world data analysis:} Built and analyzed EHR-based cohorts in the NIH All of Us Researcher Workbench for observational health-outcomes research; coauthored a 2024 oncology poster on symptoms and social factors among older cancer survivors receiving immunotherapy.
+  \item Evaluated classical and causal mediation approaches and applied them to social-science data to estimate direct and indirect effects; prepared reproducible analyses and statistical reporting for collaborators.
 \end{cvbullets}
 
 \experienceEntry
@@ -145,20 +158,29 @@ Statistician with a Ph.D. in Statistics and an M.S. in Biostatistics applying Ba
   {U.S. Food and Drug Administration, Center for Drug Evaluation and Research}
   {Silver Spring, Maryland}
 \begin{cvbullets}
-  \item Developed Bayesian and frequentist simulation workflows to investigate oncology clinical-trial questions involving imaging-assessment windows, treatment switching, and survival analysis.
-  \item Evaluated treatment-effect estimation through reproducible simulation analyses, producing analysis scripts and technical outputs for internal research review.
+  \item Developed simulations to examine how imaging-assessment schedules affect survival treatment-effect estimation; compared estimates based on simulated underlying event times with those based on scan-recorded events.
+  \item Conducted simulations for oncology treatment-switching research, including external-data-borrowing scenarios; evaluated hazard-ratio estimates across simulation settings and participated in discussions of the study design.
+  \item Presented imaging-assessment research in an Ignite talk and handed over reproducible R scripts to the team at the end of the internship.
 \end{cvbullets}
 \vspace{-4pt}
 
+\section{Selected Methodological Research}
+\begin{cvbullets}
+  \item \textbf{LoRaD.} Contributed theoretical verification and proofs to the marginal likelihood method (coauthor; \textit{Systematic Biology}, 2023).
+  \item \textbf{Monte Carlo method comparison.} First author; responsible for manuscript writing and real-data comparisons of marginal likelihood estimators (\textit{WIREs Computational Statistics}, 2026).
+  \item \textbf{KDE-based marginal likelihood estimation.} Proposed the method; conducted simulations and real-data applications, and designed visualizations (first author; manuscript previously submitted).
+  \item \textbf{Grapes / Grapes + KDE.} Develop matching constructions and training-sample/integration-region choices for marginal likelihood estimation (ongoing research).
+\end{cvbullets}
+
 \section{Technical Expertise}
 \small
-\textbf{Statistical planning:} Study design; analysis plans; sample size/power; endpoints/estimands; simulation.\\[2pt]
-\textbf{Statistical and machine-learning methods:} Bayesian inference and computation; longitudinal and multivariate modeling; LMM/GLMM/MMRM; generalized estimating equations (GEE); functional regression; latent class mixed models (LCMM); structural equation modeling (SEM); PCA and extensions; causal mediation analysis; trajectory clustering; BART, random forests, and XGBoost; simulation; cross-validation and model assessment.\\[2pt]
-\textbf{Microbiome and multi-omics:} Microbiome diversity and ordination; PERMANOVA; DMM community-type modeling; differential abundance with ANCOM-BC2, ALDEx2, and LEfSe; longitudinal omics analysis with dream; WGCNA; transcriptomic features; functional and pathway analysis with Tax4Fun2, PICRUSt2, KEGG, and limma.\\[2pt]
-\textbf{Programming:} R (primary), SAS, Stan, SQL, Python; R Markdown/Quarto, Shiny, Git, HPC/SLURM.
+\textbf{Bayesian inference and computation:} Marginal likelihood estimation; Bayesian model comparison; Monte Carlo/MCMC; simulation-based evaluation.\\[2pt]
+\textbf{Real-world data:} EHR-based cohort development and observational analysis; NIH All of Us Researcher Workbench.\\[2pt]
+\textbf{Planning and modeling:} Sample-size/power; estimands; LMM/GLMM/MMRM; GEE; functional regression; LCMM; SEM; causal mediation; sensitivity analyses.\\[2pt]
+\textbf{Biomedical data:} Microbiome diversity/ordination; PERMANOVA; ANCOM-BC2, ALDEx2, LEfSe; DMM, dream, WGCNA; pathway analysis; trajectory clustering; BART, random forests, XGBoost; cross-validation.\\[2pt]
+\textbf{Programming:} R (primary), SAS, Python, Stan, SQL; R Markdown/Quarto, Git, Shiny, HPC/SLURM.\\[2pt]
+\textbf{AI-assisted research workflows:} LLM-assisted coding, statistical analysis, literature synthesis, and reproducible report generation; workflow automation and code review using OpenAI Codex, with independent verification of code, statistical results, and source references.
 \normalsize
-
-\clearpage
 
 \section{Dissertation}
 \small
@@ -167,6 +189,7 @@ Statistician with a Ph.D. in Statistics and an M.S. in Biostatistics applying Ba
 
 \section{Peer-Reviewed Publications}
 \begin{publist}
+  \setlength{\itemsep}{0.5pt}
   \item Chen, J., \textbf{Li, A.}, Wu, W., Xu, W., Zhao, T., Starkweather, A. R., Rodriguez, L., Chen, M. H., \& Cong, X. S. (2026). \href{https://doi.org/10.3389/frmbi.2026.1884540}{Gut microbiota signatures differentiate trajectory-defined response phenotypes and predict self-management outcomes in irritable bowel syndrome}. \textit{Frontiers in Microbiomes, 5}, 1884540.
 
   \item Zhao, T., \textbf{Li, A.}, Chen, M. H., Matson, A., \& Cong, X. S. (2026). \href{https://doi.org/10.3389/fped.2026.1820878}{Early-life painful and stressful exposures and neurodevelopment in preterm infants}. \textit{Frontiers in Pediatrics, 14}, 1820878.
@@ -197,8 +220,6 @@ Statistician with a Ph.D. in Statistics and an M.S. in Biostatistics applying Ba
 
   \item Wang, Y. B., Milkey, A., \textbf{Li, A.}, Chen, M. H., Kuo, L., \& Lewis, P. O. (2023). \href{https://doi.org/10.1093/sysbio/syad007}{LoRaD: Marginal likelihood estimation with haste (but no waste)}. \textit{Systematic Biology, 72}(3), 639--648.
 \end{publist}
-
-\clearpage
 
 \section{Preprints}
 \begin{publist}
@@ -234,14 +255,10 @@ Statistician with a Ph.D. in Statistics and an M.S. in Biostatistics applying Ba
   \item \textbf{Li, A.} (2022). A new Bayesian approach for analyzing longitudinal data by leveraging multiple historical data sources in the presence of missing data. \textit{6th Eastern Asia Chapter of the International Society for Bayesian Analysis}.
 \end{presentationlist}
 
-\section{Peer Review Service}
+\section{Service}
 \small
-\textit{Journal of the American Statistical Association} (2025); \textit{Global Pediatrics} (2026).
-\normalsize
-
-\section{Professional Service}
-\small
-Volunteer, Statistics in Pharmaceuticals (2024, 2022) and World Meeting of the International Society for Bayesian Analysis (2021); Committee Member, New England Statistical Society Statathon (2022); Volunteer, New England Rare Disease Statistics Workshop (2022).
+\textbf{Peer review:} \textit{Journal of the American Statistical Association} (2025); \textit{Global Pediatrics} (2026).\\[2pt]
+\textbf{Professional service:} Volunteer---Statistics in Pharmaceuticals (2022, 2024), ISBA World Meeting (2021), and New England Rare Disease Statistics Workshop (2022); Committee Member---NESS Statathon (2022).
 \normalsize
 
 \end{document}
